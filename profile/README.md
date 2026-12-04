@@ -4,10 +4,14 @@
 
 <h1 align="center">speLABS</h1>
 
-<p align="center">Autonomous security systems for vulnerability discovery and validation.</p>
+<p align="center">Open-source AI products and autonomous systems.</p>
 
 <p align="center"><a href="https://spelabs.ai">spelabs.ai</a></p>
 
-## What we build
+## About
 
-We bring offensive security research and AI together to build practical tools—from autonomous penetration testing to systems that help open-weight models work with cybersecurity knowledge.
+SPE Labs is an AI company building open-source products and autonomous systems. We turn research and experiments into useful tools that people can use, study, and extend.
+
+## Areas we explore
+
+AI, autonomous agents, automation, and security research.
